@@ -1,0 +1,5 @@
+
+# Env & local
+.env
+*.env
+node_modules/
