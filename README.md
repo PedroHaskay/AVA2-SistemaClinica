@@ -35,7 +35,7 @@ O sistema permite o cadastro de pacientes e secretários, login seguro com JWT, 
 
  1. Clonar o repositório
 ```bash
-git clone https://github.com/SEU-USUARIO/sistema-clinica.git
+git clone https://github.com/PedroHaskay/AVA2-SistemaClinica.git
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 
